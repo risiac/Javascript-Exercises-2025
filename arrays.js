@@ -1,2 +1,3 @@
 
 // Arrays exercises
+ar = [];
